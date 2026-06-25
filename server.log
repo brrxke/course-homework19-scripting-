@@ -1,0 +1,11 @@
+2026-06-25 08:01:12 INFO Server started
+2026-06-25 08:05:33 INFO User logged in: alexcyber
+2026-06-25 08:12:47 WARNING Disk usage at 80%
+2026-06-25 08:15:01 ERROR Failed to connect to database
+2026-06-25 08:20:19 INFO Backup completed
+2026-06-25 08:31:44 ERROR Timeout on request /api/data
+2026-06-25 08:45:02 WARNING High memory usage detected
+2026-06-25 09:00:00 INFO Scheduled task executed
+2026-06-25 09:10:55 ERROR Permission denied: /var/log/app.log
+2026-06-25 09:22:11 INFO User logged out: alexcyber
+
